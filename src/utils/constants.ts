@@ -1,0 +1,17 @@
+export const DEFAULT_WALL_THICKNESS = 0.15;
+export const DEFAULT_WALL_HEIGHT = 2.7;
+export const DEFAULT_GRID_SIZE = 0.25;
+export const SNAP_ENDPOINT_THRESHOLD = 0.3;
+export const SNAP_MIDPOINT_THRESHOLD = 0.2;
+export const DEFAULT_FLOOR_THICKNESS = 0.2;
+export const DEFAULT_DOOR_WIDTH = 0.9;
+export const DEFAULT_DOOR_HEIGHT = 2.1;
+export const DEFAULT_WINDOW_WIDTH = 1.2;
+export const DEFAULT_WINDOW_HEIGHT = 1.2;
+export const DEFAULT_WINDOW_SILL_HEIGHT = 0.9;
+export const DEFAULT_ROOF_PITCH = 30;
+export const DEFAULT_ROOF_OVERHANG = 0.3;
+export const UNDO_STACK_LIMIT = 50;
+export const AUTOSAVE_DEBOUNCE_MS = 2000;
+export const CAMERA_2D_HEIGHT = 50;
+export const CAMERA_3D_DISTANCE = 30;
